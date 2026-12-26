@@ -1,0 +1,82 @@
+[
+  {
+    "name": "held-inspection",
+    "file": "held-inspection.jpg",
+    "bytes": 92953,
+    "source_bytes": 92953,
+    "exact_size": true,
+    "sha256": "ef812d1a0b1f0a60b499cef5d24f4d6ccc2740ed760e353779f71f6bbf4515cb"
+  },
+  {
+    "name": "landing",
+    "file": "landing.jpg",
+    "bytes": 87610,
+    "source_bytes": 87610,
+    "exact_size": true,
+    "sha256": "cc93ab97b2190e9cd80a865b94fbf30501cb02ffd706931b2a92844f4a48cd93"
+  },
+  {
+    "name": "lesson-approved",
+    "file": "lesson-approved.jpg",
+    "bytes": 94231,
+    "source_bytes": 94231,
+    "exact_size": true,
+    "sha256": "3286e2ece85d21521ddd6e49c765eedc17d5c23d37cf7fa3fd88f2a0993f27a9"
+  },
+  {
+    "name": "lesson-duplicate",
+    "file": "lesson-duplicate.jpg",
+    "bytes": 94295,
+    "source_bytes": 94295,
+    "exact_size": true,
+    "sha256": "38f19949a38f4dbdb06a1c5a028bc48ab925806243d02bfc01fcd406704c4500"
+  },
+  {
+    "name": "ledger-initial",
+    "file": "ledger-initial.jpg",
+    "bytes": 85549,
+    "source_bytes": 85549,
+    "exact_size": true,
+    "sha256": "1f71e50bde8954a9e15f2b700512ecd301145efa86063b7085f630d46c492b23"
+  },
+  {
+    "name": "fresh-approved",
+    "file": "fresh-approved.jpg",
+    "bytes": 93890,
+    "source_bytes": 93890,
+    "exact_size": true,
+    "sha256": "7bffc5af0d0edd69ca79f3c801266ed6a426fb45b1b5dd03ad13cd9923cd069a"
+  },
+  {
+    "name": "review-approved",
+    "file": "review-approved.jpg",
+    "bytes": 89833,
+    "source_bytes": 89833,
+    "exact_size": true,
+    "sha256": "3d84f819df58d96237a47627109c26df5cd843e2ea6f25bdada47ae2038a7a93"
+  },
+  {
+    "name": "zero-cap",
+    "file": "zero-cap.jpg",
+    "bytes": 87790,
+    "source_bytes": 87790,
+    "exact_size": true,
+    "sha256": "1cbc92344f3687bf1e5cc1efc7cf71a227d56442a8d1a2f7b206647ec1926ea4"
+  },
+  {
+    "name": "validation",
+    "file": "validation.jpg",
+    "bytes": 87815,
+    "source_bytes": 87815,
+    "exact_size": true,
+    "sha256": "31acc1e05e5c9110f1134a1bb8bcb348987945c6188d1c62a90f79d3838cb328"
+  },
+  {
+    "name": "economics",
+    "file": "economics.jpg",
+    "bytes": 90453,
+    "source_bytes": 90453,
+    "exact_size": true,
+    "sha256": "189a70800e8708eff8e6699d5531bd6bdb4c5524051ef920d67a437a75622ffa"
+  }
+]
