@@ -1,0 +1,56 @@
+{
+  "test": {
+    "bootstrap_4000_campaign_resamples": true,
+    "abuse_paid_reduction_quantiles": [
+      0.20540419884169886,
+      0.4,
+      0.6170212765957447
+    ],
+    "legit_held_reduction_quantiles": [
+      0.28971801482436355,
+      0.4365079365079365,
+      0.635297181372549
+    ],
+    "model_brier": 0.036830103644408925
+  },
+  "stress": {
+    "bootstrap_4000_campaign_resamples": true,
+    "abuse_paid_reduction_quantiles": [
+      0.17692307692307696,
+      0.26522881880024735,
+      0.34722430139720556
+    ],
+    "legit_held_reduction_quantiles": [
+      0.08943089430894313,
+      0.16666666666666663,
+      0.2512843981813832
+    ],
+    "model_brier": 0.07584560649920633
+  },
+  "files": {
+    "model.json": {
+      "bytes": 538,
+      "gzip_bytes": 313
+    },
+    "model.js": {
+      "bytes": 11591,
+      "gzip_bytes": 1638
+    },
+    "ledger.js": {
+      "bytes": 4825,
+      "gzip_bytes": 1929
+    },
+    "app.js": {
+      "bytes": 11566,
+      "gzip_bytes": 4357
+    },
+    "index.html": {
+      "bytes": 11310,
+      "gzip_bytes": 3973
+    },
+    "style.css": {
+      "bytes": 10585,
+      "gzip_bytes": 2954
+    }
+  }
+}

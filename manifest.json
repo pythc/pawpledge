@@ -1,0 +1,98 @@
+{
+  ".gitignore": {
+    "sha256": "cbac842ee67d508b7e69a9ad61ecd3a1e905150add872261cd9f9c7f0990423d",
+    "bytes": 52
+  },
+  ".nojekyll": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "LICENSE": {
+    "sha256": "8de38e4f424c538a9d0ec86f1b0612949cd87ffe8672de5f73000d085a458b43",
+    "bytes": 1067
+  },
+  "README.md": {
+    "sha256": "bb11c51bd97e56bf792a74fbe5c9ea0b47831e2f2b53b66340635c0961380311",
+    "bytes": 4253
+  },
+  "index.html": {
+    "sha256": "a69a45d576f1fb436ccfb0302c7a1b5c2bb2fa61cfdc0d04b15fbb727209e0ba",
+    "bytes": 11310
+  },
+  "style.css": {
+    "sha256": "1f70a59504e495e7e1e78766766a1b194cf829223e7ae125772f7e4bccb353ba",
+    "bytes": 10585
+  },
+  "app.js": {
+    "sha256": "732db1bd5af633c36dfe1470f1b6fffadbd2d5f64c3409c9308cfac91a2cf63d",
+    "bytes": 11566
+  },
+  "ledger.js": {
+    "sha256": "467e607b16a9922922cb1f99b6022ba3cd809ede8c7de427e4434844b2ef6ec3",
+    "bytes": 4825
+  },
+  "model.js": {
+    "sha256": "f65bfb2d82acf37e46b33bf98364c4d58a5dc0e219a26648be88637e0324fd22",
+    "bytes": 11591
+  },
+  "model.json": {
+    "sha256": "f67a4916e1192069a60274a420bd7f95b5d8f618582481bc003edd312bc75549",
+    "bytes": 538
+  },
+  "metrics.json": {
+    "sha256": "b799aee1d4892a06100790a89ccb4d543be4406cb1ef2e56515eda01a54f626a",
+    "bytes": 10252
+  },
+  "validation_details.json": {
+    "sha256": "3d0c70331db34cbfaa74c348fc3967175f236c186870c997125c3afe9685b06e",
+    "bytes": 1148
+  },
+  "node_perf.json": {
+    "sha256": "a58f0030594697ecdfaeab9ecf30b7c6cf19aa42dab1dfc27182b861bfb22d91",
+    "bytes": 459
+  },
+  "experiment.py": {
+    "sha256": "0663b9ff49aacffbe99e469bbf0bf6193ffa2c28ffc6bed72da830b286dd2833",
+    "bytes": 10779
+  },
+  "verify_model.py": {
+    "sha256": "1a57fccd1446b6fa4dada2293f58c166905e6c627748a396e3c60c30e7c3b1c6",
+    "bytes": 2205
+  },
+  "build_notebook.py": {
+    "sha256": "53f09aa50f173c6330d3550bf8787841ac8a1de65a0da8bf6e227c28e646cc27",
+    "bytes": 9027
+  },
+  "pawpledge-kaggle.ipynb": {
+    "sha256": "32430b600523732133d7f30ac61eeebe73a1f89d50f00e46b3ebc2251b8bbd9b",
+    "bytes": 22516
+  },
+  "parity.test.js": {
+    "sha256": "44ae7d4b6b66c94f102b76e0976105a8364c27e21f4d02cb3f7cedb846508e53",
+    "bytes": 578
+  },
+  "parity_fixture.json": {
+    "sha256": "f41782a0407010a195661ebdeadf78cc8686249daa26e1aa23085cec563e0591",
+    "bytes": 65749
+  },
+  "ledger.test.js": {
+    "sha256": "7b32dfb274dadc148329dae6f29c7f8cc9f0ba1c8b15919fcca854f88b02e099",
+    "bytes": 4999
+  },
+  "browser_test.py": {
+    "sha256": "4f9bf0dab6d2d9a317517322af142b77e5eedeafed39e1e3696359f44004804a",
+    "bytes": 4916
+  },
+  "cover.png": {
+    "sha256": "7f958e472c1a91e56522db6cb0b81e59ddadf2093dec1035074f115a078e70b3",
+    "bytes": 69494
+  },
+  "docs/validation-log.md": {
+    "sha256": "5e92c8cc74b0a34139bd66ffab684ab7e86a00f136e3f3defe4add0ed4dc762a",
+    "bytes": 1855
+  },
+  "docs/cover.py": {
+    "sha256": "1e9bcfe1902b1b9d2441c34588340dc81060fc6864483606bfec54da0acd104d",
+    "bytes": 1348
+  }
+}

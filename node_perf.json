@@ -1,0 +1,17 @@
+{
+  "runtime": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "batch_count": 200000,
+  "microseconds_per_score": [
+    0.24473814,
+    0.16144510499999995,
+    0.15780104499999995,
+    0.17239615000000003,
+    0.16412327000000004,
+    0.17178435499999992
+  ],
+  "model_minified_json_bytes": 411,
+  "checksum": 5137.668072004814,
+  "environment_note": "local Node.js V8, same scoring core as browser; not actual browser timing or hosted performance."
+}

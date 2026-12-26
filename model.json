@@ -1,0 +1,29 @@
+{
+  "intercept": 5.8838555776796,
+  "coef": [
+    -1.887496724946596,
+    6.119296475424944,
+    -7.058640161503071,
+    -11.622044407910103,
+    5.4972244224450835,
+    8.926616730323753
+  ],
+  "featureLabels": [
+    "Account age",
+    "Activity rate",
+    "Active time",
+    "Evidence completeness",
+    "Device-linked actors",
+    "Failed checks"
+  ],
+  "features": [
+    "account_age",
+    "action_rate",
+    "active_time",
+    "evidence",
+    "device_actors",
+    "failed_checks"
+  ],
+  "C": 10.0,
+  "version": "pawpledge-logit-1"
+}
